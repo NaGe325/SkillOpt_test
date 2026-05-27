@@ -1,0 +1,9 @@
+[
+  {
+    "id": "val-001",
+    "input": "Fix this AgentScope Java snippet: model.generate(messages, null, null).block();",
+    "expected": "flatMap",
+    "metric": "contains"
+  }
+]
+

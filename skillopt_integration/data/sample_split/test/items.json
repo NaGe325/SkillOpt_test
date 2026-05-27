@@ -1,0 +1,9 @@
+[
+  {
+    "id": "test-001",
+    "input": "Create a minimal AgentScope Java main method and mention where blocking is acceptable.",
+    "expected": "main",
+    "metric": "contains"
+  }
+]
+

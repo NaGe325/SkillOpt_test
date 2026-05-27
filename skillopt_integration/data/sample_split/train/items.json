@@ -1,0 +1,15 @@
+[
+  {
+    "id": "train-001",
+    "input": "Write an AgentScope Java service method that calls a model reactively without blocking.",
+    "expected": "Mono",
+    "metric": "contains"
+  },
+  {
+    "id": "train-002",
+    "input": "Show how to read an API key in an AgentScope Java example.",
+    "expected": "System.getenv",
+    "metric": "contains"
+  }
+]
+
